@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local logs and runtime artifacts
+*.log
+streamlit_*.out.log
+streamlit_*.err.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.tmp
+~$*.docx
+
+# Course source materials kept locally, not needed for the deployed app
+*.pdf
+*.docx
+
+# Secrets
+.env
+.env.*
+!.env.example
